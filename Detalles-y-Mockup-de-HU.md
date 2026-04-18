@@ -1,7 +1,6 @@
-# DETALLES DE HISTORIAS
-## MASCOTAS
+# MASCOTAS
 
-### HU01
+## HU01
 
 | Elemento | Descripción |
 |----------|------------|
@@ -12,7 +11,7 @@
 
   
 
-### HU02
+## HU02
 
 | Elemento | Descripción |
 |----------|------------|
@@ -22,7 +21,7 @@
 | Mockup |<img width="315" height="505" alt="image" src="https://github.com/user-attachments/assets/87e579b8-b17f-4654-b163-47fba454b80a" /> |
 
 
-### HU03
+## HU03
 
 | Elemento | Descripción |
 |----------|------------|
