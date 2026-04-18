@@ -1,6 +1,6 @@
-# Historia de Usuario
+# Mascotas
 
-## Encargado = Santiago Rincon
+### Encargado = Santiago Rincon
 
 | IDENTIFICACIÓN | Nombre             | Resumen                                                                 | Detalle   | Revisa   |
 |----------------|--------------------|-------------------------------------------------------------------------|-----------|----------|
