@@ -1,4 +1,6 @@
-Usuarios 
+#Usuarios/Autenticacion
+
+### Encargado : Santiago Rincon
 
 | IDENTIFICACIÓN | Nombre             | Resumen                                                                 | Detalle   | Revisa   |
 |----------------|--------------------|-------------------------------------------------------------------------|-----------|----------|
