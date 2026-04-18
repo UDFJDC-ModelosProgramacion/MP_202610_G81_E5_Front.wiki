@@ -16,7 +16,7 @@ HU02
 | Nombre de la historia de usuario | Consultar mascota |
 | Resumen de la historia de usuario | Como usuario quiero consultar la información de mi mascota |
 | Criterios de aceptación | 1. El sistema muestra la lista de mascotas registradas.<br>2. El usuario puede seleccionar una mascota.<br>3. Se muestra información como nombre, edad, raza y estado.<br>4. Si no hay mascotas, se muestra un mensaje informativo.<br>5. La información se carga correctamente. |
-| Mockup |  |
+| Mockup |<img width="315" height="505" alt="image" src="https://github.com/user-attachments/assets/87e579b8-b17f-4654-b163-47fba454b80a" /> |
 
 
 HU03
@@ -26,4 +26,4 @@ HU03
 | Nombre de la historia de usuario | Registrar mascota |
 | Resumen de la historia de usuario | Como usuario quiero registrar una mascota para guardar su información en el sistema |
 | Criterios de aceptación | 1. El sistema permite ingresar nombre, edad, raza y tipo de mascota.<br>2. Todos los campos son obligatorios.<br>3. El usuario puede guardar la información.<br>4. La mascota queda registrada correctamente.<br>5. Se muestra mensaje de registro exitoso. |
-| Mockup |  |
+| Mockup | <img width="324" height="490" alt="image" src="https://github.com/user-attachments/assets/22bbe1fa-3d3e-475a-9775-2c92f63de9fc" /> |
