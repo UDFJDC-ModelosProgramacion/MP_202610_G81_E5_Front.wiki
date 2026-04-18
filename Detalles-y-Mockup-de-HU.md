@@ -5,7 +5,9 @@ HU01
 | Nombre de la historia de usuario | Crear cuenta |
 | Resumen de la historia de usuario | Como usuario quiero crear una cuenta para acceder al sistema |
 | Criterios de aceptación | 1. El sistema permite ingresar nombre, correo y contraseña.<br>2. El correo debe ser único en el sistema.<br>3. La contraseña debe tener mínimo 8 caracteres.<br>4. Todos los campos son obligatorios.<br>5. El sistema registra al usuario correctamente.<br>6. Se muestra mensaje de registro exitoso. |
-| Mockup |  |
+| Mockup |
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/e5c5f966-2b6c-4e75-bb4e-daf2f4b66a36" />
+  |
 
 
 HU02
