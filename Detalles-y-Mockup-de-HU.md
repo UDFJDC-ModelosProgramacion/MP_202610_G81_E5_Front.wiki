@@ -1,5 +1,5 @@
 # MASCOTAS
-
+Encargado: Santiago Rincon
 ## HU01
 
 | Elemento | Descripción |
