@@ -1,6 +1,6 @@
- ###Usuarios/Autenticacion
+# Historia de Usuario
 
- #Encargado : Santiago Rincon
+## Encargado = Santiago Rincon
 
 | IDENTIFICACIÓN | Nombre             | Resumen                                                                 | Detalle   | Revisa   |
 |----------------|--------------------|-------------------------------------------------------------------------|-----------|----------|
