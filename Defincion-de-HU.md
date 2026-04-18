@@ -1,4 +1,4 @@
-# Mascotas
+# MASCOTAS
 
 ### Encargado = Santiago Rincon
 
