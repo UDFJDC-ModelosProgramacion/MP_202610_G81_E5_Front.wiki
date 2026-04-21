@@ -1,4 +1,4 @@
-### REGLAS DE NEGOCIO FRONT - REFLEXIÓN Y MEJORAS BREVES
+### REFLEXIÓN Y MEJORAS BREVES
 
 ## REFLEXIÓN:
 Se notó que mezclar lo técnico y lo urgente en un solo canal generaba ruido.
