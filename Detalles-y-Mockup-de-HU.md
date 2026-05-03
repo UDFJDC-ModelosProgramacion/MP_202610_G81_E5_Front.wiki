@@ -99,3 +99,30 @@ Encargado: Daniel Martínez
 | Resumen de la historia de usuario | Como veterinario quiero registrar una convivencia de prueba para evaluar la adaptación de la mascota en su posible nuevo hogar. |
 | Criterios de aceptación | 1. El sistema permite enlazar la convivencia de prueba con un proceso de adopción existente y un veterinario responsable.<br>2. El sistema permite establecer una fecha de inicio y una fecha de fin proyectada para la prueba.<br>3. La fecha de fin no puede ser anterior a la fecha de inicio.<br>4. El sistema permite registrar el estado o resultado de la convivencia.<br>5. El registro se guarda exitosamente en el historial del proceso de adopción.<br>6. Se muestra una alerta visual confirmando que el periodo de prueba ha iniciado o sido registrado. |
 | Mockup | <img width="292" height="426" alt="mockup-hu10" src="URL_DE_TU_IMAGEN_AQUI" /> |
+
+## HU11
+
+| Elemento | Descripción |
+|----------|------------|
+| Nombre de la historia de usuario | Gestión y Validación de Solicitudes |
+| Resumen de la historia de usuario | Como Encargado de Procesos, quiero un sistema de recepción de formularios para filtrar a los candidatos según los requisitos mínimos de la fundación. |
+| Criterios de aceptación | 1. El formulario debe validar campos obligatorios: identificación, dirección, teléfono y referencias.<br>2. El sistema debe asignar un ID único a cada solicitud y un estado inicial.<br>3. Se debe permitir la carga de documentos de soporte (identidad y comprobante de domicilio).<br>4. El sistema debe detectar duplicados por número de documento para evitar múltiples procesos activos de un mismo usuario. |
+| Mockup | <img width="292" height="426" alt="mockup-hu11" src="URL_DE_TU_IMAGEN_AQUI" /> |
+
+## HU12
+
+| Elemento | Descripción |
+|----------|------------|
+| Nombre de la historia de usuario | Monitor de Co-hábitat con Línea de Tiempo |
+| Resumen de la historia de usuario | Como Encargado de Procesos, quiero ver un cronograma del periodo de convivencia para rastrear los días restantes y el estado de la prueba. |
+| Criterios de aceptación | 1. Se debe implementar un componente de "DateRangePicker" para seleccionar y visualizar startDate y endDate en un calendario.<br>2. La UI debe calcular y mostrar visualmente una cuenta regresiva de los días que faltan para que termine el co-hábitat basado en la endDate.<br>3. Debe existir un formulario de comentarios tipo "Feed" donde se listen las observaciones del veterinario y el adoptante vinculadas al adoptionProcess.<br>4. Si el status de la prueba es diferente a "activo", los campos de edición de fecha deben deshabilitarse (read-only) para proteger la integridad de los datos.|
+| Mockup | <img width="292" height="426" alt="mockup-hu12" src="URL_DE_TU_IMAGEN_AQUI" /> |
+
+## HU13
+
+| Elemento | Descripción |
+|----------|------------|
+| Nombre de la historia de usuario | Panel de Control del Proceso y Veterinario |
+| Resumen de la historia de usuario | Como Encargado, quiero visualizar una tarjeta de proceso que consolide los datos de la solicitud y el veterinario asignado para gestionar el flujo de trabajo |
+| Criterios de aceptación | 1. La vista debe renderizar la información del adopter y el veterinarian asociado extrayendo los datos de las relaciones.<br>2. Se debe mostrar la fecha de solicitud (requestDate) formateada según la configuración regional del usuario.<br>3. El componente debe cambiar su color perimetral o mostrar un "Badge" basado en el valor del String status (ej: Azul para "en proceso", Verde para "aprobado").<br>4. Debe incluir un botón de "Acción Rápida" para asignar o cambiar el veterinario mediante un modal de selección. |
+| Mockup | <img width="292" height="426" alt="mockup-hu13" src="URL_DE_TU_IMAGEN_AQUI" /> |
