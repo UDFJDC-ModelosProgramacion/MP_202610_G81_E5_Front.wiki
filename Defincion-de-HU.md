@@ -14,3 +14,6 @@ Encargado: Santiago Rincon
 | HU08 |Solicitar adopción |Como adoptante quiero crear una solicitud de adopción para iniciar el proceso de integrar una mascota a mi familia |Daniel Martínez | ? |
 | HU09 |Crear evento refugio |Como administrador quiero registrar un evento (ej. jornada de adopción) para atraer posibles adoptantes al refugio |Daniel Martínez | ? |
 | HU10 |Convivencia de prueba |Como veterinario quiero registrar una convivencia de prueba para evaluar la adaptación de la mascota en su posible nuevo hogar |Daniel Martínez | ? |
+| HU11 |Gestión y Validación de Solicitudes|Como Encargado de Procesos, quiero un sistema de recepción de formularios para filtrar a los candidatos según los requisitos mínimos de la fundación.|Dylan Silva | ? |
+| HU12 | Observaciones de Co-hábitat|Como Encargado de Procesos, quiero recolectar las observaciones del adoptante y del personal durante las pruebas de convivencia para evaluar la compatibilidad desde ambas perspectivas.|Dylan Silva | ? |
+| HU13 |Resolución y Cierre de Proceso |Como Encargado de Procesos, quiero formalizar la decisión final (Aceptación/Rechazo) para actualizar el inventario de mascotas y generar la documentación legal.|Dylan Silva | ? |
