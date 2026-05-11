@@ -90,8 +90,7 @@ Encargado: Daniel Martínez
 | Nombre de la historia de usuario | Crear evento de refugio |
 | Resumen de la historia de usuario | Como administrador quiero registrar un evento (ej. jornada de adopción) para atraer posibles adoptantes al refugio. |
 | Criterios de aceptación | 1. El sistema permite ingresar el nombre del evento, la fecha programada y el tipo de evento.<br>2. El sistema permite asociar el evento a un refugio (`Shelter`) existente.<br>3. La fecha del evento no puede ser una fecha en el pasado.<br>4. Todos los campos (nombre, fecha, tipo y refugio) son obligatorios.<br>5. El sistema guarda el evento y lo refleja en la lista de eventos del refugio.<br>6. Se muestra un mensaje indicando que el evento fue creado exitosamente. |
-| Mockup | <img width="292" height="426" alt="mockup-hu09" src="" /> |
-
+| Mockup | <img width="292" height="426" alt="mockup-hu09" src="https://github.com/user-attachments/assets/a2110f5f-cd4d-4f20-a7dd-06653b0d5f92" /> |
 ## HU10
 
 | Elemento | Descripción |
@@ -99,8 +98,9 @@ Encargado: Daniel Martínez
 | Nombre de la historia de usuario | Registrar convivencia de prueba |
 | Resumen de la historia de usuario | Como veterinario quiero registrar una convivencia de prueba para evaluar la adaptación de la mascota en su posible nuevo hogar. |
 | Criterios de aceptación | 1. El sistema permite enlazar la convivencia de prueba con un proceso de adopción existente y un veterinario responsable.<br>2. El sistema permite establecer una fecha de inicio y una fecha de fin proyectada para la prueba.<br>3. La fecha de fin no puede ser anterior a la fecha de inicio.<br>4. El sistema permite registrar el estado o resultado de la convivencia.<br>5. El registro se guarda exitosamente en el historial del proceso de adopción.<br>6. Se muestra una alerta visual confirmando que el periodo de prueba ha iniciado o sido registrado. |
-| Mockup | <img width="292" height="426" alt="mockup-hu10" src="" /> |
+| Mockup | <img width="292" height="426" alt="mockup-hu10" src="https://github.com/user-attachments/assets/7e4638bd-ec56-495f-a875-7b5c90b55ecc" /> |
 
+Encargado: Dylan Silva
 ## HU11
 
 | Elemento | Descripción |
