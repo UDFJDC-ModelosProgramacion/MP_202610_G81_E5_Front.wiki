@@ -80,7 +80,7 @@ Encargado: Daniel Martínez
 | Nombre de la historia de usuario | Solicitar adopción |
 | Resumen de la historia de usuario | Como adoptante quiero crear una solicitud de adopción para iniciar el proceso de integrar una mascota a mi familia. |
 | Criterios de aceptación | 1. El sistema permite al usuario seleccionar la mascota que desea adoptar.<br>2. El sistema requiere ingresar el tipo de vivienda (ej. Casa, Apartamento) y si actualmente tiene otras mascotas.<br>3. Los campos de tipo de vivienda y posesión de mascotas son obligatorios.<br>4. No se permite crear la solicitud si el usuario ya tiene un proceso de adopción activo para la misma mascota.<br>5. El sistema registra la solicitud y la enlaza correctamente con el adoptante.<br>6. Se muestra un mensaje de confirmación de "Solicitud enviada exitosamente". |
-| Mockup | <img width="292" height="426" alt="mockup-hu08" src="URL_DE_TU_IMAGEN_AQUI" /> |
+| Mockup | <img width="292" height="426" alt="mockup-hu08" src="" /> |
 
 ## HU09
 
@@ -89,7 +89,7 @@ Encargado: Daniel Martínez
 | Nombre de la historia de usuario | Crear evento de refugio |
 | Resumen de la historia de usuario | Como administrador quiero registrar un evento (ej. jornada de adopción) para atraer posibles adoptantes al refugio. |
 | Criterios de aceptación | 1. El sistema permite ingresar el nombre del evento, la fecha programada y el tipo de evento.<br>2. El sistema permite asociar el evento a un refugio (`Shelter`) existente.<br>3. La fecha del evento no puede ser una fecha en el pasado.<br>4. Todos los campos (nombre, fecha, tipo y refugio) son obligatorios.<br>5. El sistema guarda el evento y lo refleja en la lista de eventos del refugio.<br>6. Se muestra un mensaje indicando que el evento fue creado exitosamente. |
-| Mockup | <img width="292" height="426" alt="mockup-hu09" src="URL_DE_TU_IMAGEN_AQUI" /> |
+| Mockup | <img width="292" height="426" alt="mockup-hu09" src="" /> |
 
 ## HU10
 
@@ -98,7 +98,7 @@ Encargado: Daniel Martínez
 | Nombre de la historia de usuario | Registrar convivencia de prueba |
 | Resumen de la historia de usuario | Como veterinario quiero registrar una convivencia de prueba para evaluar la adaptación de la mascota en su posible nuevo hogar. |
 | Criterios de aceptación | 1. El sistema permite enlazar la convivencia de prueba con un proceso de adopción existente y un veterinario responsable.<br>2. El sistema permite establecer una fecha de inicio y una fecha de fin proyectada para la prueba.<br>3. La fecha de fin no puede ser anterior a la fecha de inicio.<br>4. El sistema permite registrar el estado o resultado de la convivencia.<br>5. El registro se guarda exitosamente en el historial del proceso de adopción.<br>6. Se muestra una alerta visual confirmando que el periodo de prueba ha iniciado o sido registrado. |
-| Mockup | <img width="292" height="426" alt="mockup-hu10" src="URL_DE_TU_IMAGEN_AQUI" /> |
+| Mockup | <img width="292" height="426" alt="mockup-hu10" src="" /> |
 
 ## HU11
 
