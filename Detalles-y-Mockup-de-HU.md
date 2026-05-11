@@ -80,7 +80,8 @@ Encargado: Daniel Martínez
 | Nombre de la historia de usuario | Solicitar adopción |
 | Resumen de la historia de usuario | Como adoptante quiero crear una solicitud de adopción para iniciar el proceso de integrar una mascota a mi familia. |
 | Criterios de aceptación | 1. El sistema permite al usuario seleccionar la mascota que desea adoptar.<br>2. El sistema requiere ingresar el tipo de vivienda (ej. Casa, Apartamento) y si actualmente tiene otras mascotas.<br>3. Los campos de tipo de vivienda y posesión de mascotas son obligatorios.<br>4. No se permite crear la solicitud si el usuario ya tiene un proceso de adopción activo para la misma mascota.<br>5. El sistema registra la solicitud y la enlaza correctamente con el adoptante.<br>6. Se muestra un mensaje de confirmación de "Solicitud enviada exitosamente". |
-| Mockup | <img width="292" height="426" alt="mockup-hu08" src="" /> |
+| Mockup | <img width="292" height="426" alt="mockup-hu08" src="https://github.com/user-attachments/assets/d1198ee7-0922-4a00-b99f-3625645858dd" /> |
+
 
 ## HU09
 
@@ -106,9 +107,7 @@ Encargado: Daniel Martínez
 |----------|------------|
 | Nombre de la historia de usuario | Gestión y Validación de Solicitudes |
 | Resumen de la historia de usuario | Como Encargado de Procesos, quiero un sistema de recepción de formularios para filtrar a los candidatos según los requisitos mínimos de la fundación. |
-| Criterios de aceptación | 1. Dado que el encargado accede al sistema, cuando la página carga correctamente, entonces se muestran todos los procesos de adopción registrados en la fundación.<br>2.Dado que el encargado necesita buscar candidatos específicos, cuando aplica uno o más filtros disponibles, entonces la lista se reduce mostrando únicamente los procesos que cumplen con los criterios seleccionados.<br>3. Dado que el encargado aplica filtros muy restrictivos, cuando ningún proceso coincide con los criterios ingresados, entonces el sistema notifica claramente que no existen resultados para esa búsqueda.<br>4.Dado que el encargado desea ver nuevamente todos los procesos, cuando limpia los filtros aplicados, entonces la lista
-<img width="524" height="772" alt="Captura de pantalla 2026-05-11 003203" src="https://github.com/user-attachments/assets/0e4bade1-8c8d-4d85-bcb1-8781d7f8c8a1" />
- vuelve a mostrar la totalidad de los procesos de adopción sin ninguna restricción. |
+| Criterios de aceptación | 1. Dado que el encargado accede al sistema, cuando la página carga correctamente, entonces se muestran todos los procesos de adopción registrados en la fundación.<br>2.Dado que el encargado necesita buscar candidatos específicos, cuando aplica uno o más filtros disponibles, entonces la lista se reduce mostrando únicamente los procesos que cumplen con los criterios seleccionados.<br>3. Dado que el encargado aplica filtros muy restrictivos, cuando ningún proceso coincide con los criterios ingresados, entonces el sistema notifica claramente que no existen resultados para esa búsqueda.<br>4.Dado que el encargado desea ver nuevamente todos los procesos, cuando limpia los filtros aplicados, entonces la lista vuelve a mostrar la totalidad de los procesos de adopción sin ninguna restricción. |
 | Mockup | <img width="292" height="426" alt="mockup-hu11" src="https://github.com/user-attachments/files/27325859/Historia.de.usuario.pdf"/> |
 
 
