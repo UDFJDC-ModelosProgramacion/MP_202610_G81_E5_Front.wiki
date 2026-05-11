@@ -106,7 +106,8 @@ Encargado: Daniel Martínez
 |----------|------------|
 | Nombre de la historia de usuario | Gestión y Validación de Solicitudes |
 | Resumen de la historia de usuario | Como Encargado de Procesos, quiero un sistema de recepción de formularios para filtrar a los candidatos según los requisitos mínimos de la fundación. |
-| Criterios de aceptación | 1. El formulario debe validar campos obligatorios: identificación, dirección, teléfono y referencias.<br>2. El sistema debe asignar un ID único a cada solicitud y un estado inicial.<br>3. Se debe permitir la carga de documentos de soporte (identidad y comprobante de domicilio).<br>4. El sistema debe detectar duplicados por número de documento para evitar múltiples procesos activos de un mismo usuario. |
+| Criterios de aceptación | 1. Dado que el encargado accede al sistema, cuando la página carga correctamente, entonces se muestran todos los procesos de adopción registrados en la fundación.<br>2.Dado que el encargado necesita buscar candidatos específicos, cuando aplica uno o más filtros disponibles, entonces la lista se reduce mostrando únicamente los procesos que cumplen con los criterios seleccionados.<br>3. Dado que el encargado aplica filtros muy restrictivos, cuando ningún proceso coincide con los criterios ingresados, entonces el sistema notifica claramente que no existen resultados para esa búsqueda.<br>
+Dado que el encargado desea ver nuevamente todos los procesos, cuando limpia los filtros aplicados, entonces la lista vuelve a mostrar la totalidad de los procesos de adopción sin ninguna restricción. |
 | Mockup | <img width="292" height="426" alt="mockup-hu11" src="https://github.com/user-attachments/files/27325859/Historia.de.usuario.pdf"/> |
 
 
