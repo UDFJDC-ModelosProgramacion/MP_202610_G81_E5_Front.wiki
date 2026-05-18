@@ -108,7 +108,7 @@ Encargado: Dylan Silva
 | Nombre de la historia de usuario | Gestión y Validación de Solicitudes |
 | Resumen de la historia de usuario | Como Encargado de Procesos, quiero un sistema de recepción de formularios para filtrar a los candidatos según los requisitos mínimos de la fundación. |
 | Criterios de aceptación | 1. Dado que el encargado accede al sistema, cuando la página carga correctamente, entonces se muestran todos los procesos de adopción registrados en la fundación.<br>2.Dado que el encargado necesita buscar candidatos específicos, cuando aplica uno o más filtros disponibles, entonces la lista se reduce mostrando únicamente los procesos que cumplen con los criterios seleccionados.<br>3. Dado que el encargado aplica filtros muy restrictivos, cuando ningún proceso coincide con los criterios ingresados, entonces el sistema notifica claramente que no existen resultados para esa búsqueda.<br>4.Dado que el encargado desea ver nuevamente todos los procesos, cuando limpia los filtros aplicados, entonces la lista vuelve a mostrar la totalidad de los procesos de adopción sin ninguna restricción. |
-| Mockup | <img width="292" height="426" alt="mockup-hu11" src="https://github.com/user-attachments/files/27325859/Historia.de.usuario.pdf"/> |
+| Mockup | <img width="292" height="426" alt="HU11" src="https://github.com/user-attachments/assets/5a83556c-6534-444c-bae6-d8ca434efe0a" />
 
 
 ## HU12
@@ -118,13 +118,16 @@ Encargado: Dylan Silva
 | Nombre de la historia de usuario | Monitor de Co-hábitat con Línea de Tiempo |
 | Resumen de la historia de usuario | Como Encargado de Procesos, quiero ver un cronograma del periodo de convivencia para rastrear los días restantes y el estado de la prueba. |
 | Criterios de aceptación | 1. Se debe implementar un componente de "DateRangePicker" para seleccionar y visualizar startDate y endDate en un calendario.<br>2. La UI debe calcular y mostrar visualmente una cuenta regresiva de los días que faltan para que termine el co-hábitat basado en la endDate.<br>3. Debe existir un formulario de comentarios tipo "Feed" donde se listen las observaciones del veterinario y el adoptante vinculadas al adoptionProcess.<br>4. Si el status de la prueba es diferente a "activo", los campos de edición de fecha deben deshabilitarse (read-only) para proteger la integridad de los datos.|
-| Mockup | <img width="292" height="426" alt="mockup-hu12" src="URL_DE_TU_IMAGEN_AQUI" /> |
+| Mockup | <img width="355" height="775" alt="Captura de pantalla 2026-05-18 184725" src="https://github.com/user-attachments/assets/5e1708dc-5421-4a9e-b32f-a9066694a90f" /> |
+
 
 ## HU13
 
+
 | Elemento | Descripción |
 |----------|------------|
-| Nombre de la historia de usuario | Panel de Control del Proceso y Veterinario |
-| Resumen de la historia de usuario | Como Encargado, quiero visualizar una tarjeta de proceso que consolide los datos de la solicitud y el veterinario asignado para gestionar el flujo de trabajo |
-| Criterios de aceptación | 1. La vista debe renderizar la información del adopter y el veterinarian asociado extrayendo los datos de las relaciones.<br>2. Se debe mostrar la fecha de solicitud (requestDate) formateada según la configuración regional del usuario.<br>3. El componente debe cambiar su color perimetral o mostrar un "Badge" basado en el valor del String status (ej: Azul para "en proceso", Verde para "aprobado").<br>4. Debe incluir un botón de "Acción Rápida" para asignar o cambiar el veterinario mediante un modal de selección. |
-| Mockup | <img width="292" height="426" alt="mockup-hu13" src="URL_DE_TU_IMAGEN_AQUI" /> |
+| Nombre de la historia de usuario | Panel de Control del Proceso |
+| Resumen de la historia de usuario | Como Encargado de Procesos, quiero poder actualizar los datos de una prueba de convivencia existente, para corregir fechas, cambiar el estado o reasignar el veterinario según la evolución del proceso. |
+| Criterios de aceptación | 1.El sistema carga los datos actuales de la prueba y los muestra precargados en el formulario.<br>2.El encargado puede modificar startDate, endDate, status y veterinianId.<br>3.Al guardar, se envía un PUT con todos los campos y se notifica el resultado.<br>4.Si el estado es diferente a "activo", los campos de fecha se bloquean.<br>5.Si el ID no existe, el sistema muestra un mensaje de error claro.|
+| Mockup | <img width="377" height="784" alt="Captura de pantalla 2026-05-18 184656" src="https://github.com/user-attachments/assets/43a2fef4-cf43-4775-a358-e7fa7c7d0117" />
+
