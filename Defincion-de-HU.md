@@ -16,4 +16,4 @@ Encargado: Santiago Rincon
 | HU10 |Convivencia de prueba |Como veterinario quiero registrar una convivencia de prueba para evaluar la adaptación de la mascota en su posible nuevo hogar |Daniel Martínez | ? |
 | HU11 |Gestión y Validación de Solicitudes|Como Encargado de Procesos, quiero un sistema de recepción de formularios para filtrar a los candidatos según los requisitos mínimos de la fundación.|Dylan Silva | ? |
 | HU12 | Monitor de Co-hábitat con Línea de Tiempo|Como Encargado de Procesos, quiero ver un cronograma del periodo de convivencia para rastrear los días restantes y el estado de la prueba.|Dylan Silva | ? |
-| HU13 | Panel de Control del Proceso y Veterinario |Como Encargado, quiero visualizar una tarjeta de proceso que consolide los datos de la solicitud y el veterinario asignado para gestionar el flujo de trabajo|Dylan Silva | ? |
+| HU13 | Panel de Control del Proceso |Como Encargado de Procesos, quiero poder actualizar los datos de una prueba de convivencia existente, para corregir fechas, cambiar el estado o reasignar el veterinario según la evolución del proceso.|Dylan Silva | ? |
