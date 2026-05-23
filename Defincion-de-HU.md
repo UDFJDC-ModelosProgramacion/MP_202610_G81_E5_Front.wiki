@@ -17,3 +17,5 @@ Encargado: Santiago Rincon
 | HU11 |Gestión y Validación de Solicitudes|Como Encargado de Procesos, quiero un sistema de recepción de formularios para filtrar a los candidatos según los requisitos mínimos de la fundación.|Dylan Silva | ? |
 | HU12 | Monitor de Co-hábitat con Línea de Tiempo|Como Encargado de Procesos, quiero ver un cronograma del periodo de convivencia para rastrear los días restantes y el estado de la prueba.|Dylan Silva | ? |
 | HU13 | Panel de Control del Proceso |Como Encargado de Procesos, quiero poder actualizar los datos de una prueba de convivencia existente, para corregir fechas, cambiar el estado o reasignar el veterinario según la evolución del proceso.|Dylan Silva | ? |
+| HU14 | Registrar Veterinario | Como refugio, deseo poder crear o registrar veterinarios a mi refugio, y definir tanto su especializacion como credencial | Daniel Cruz| ? |
+| HU15 | Registrar Tipo de Evento de vida | Como refugio y veterinario, deseo poder registrar tipos de eventos de vida, con el fin de categorizar los mismo y poder encontrarlos de mejor manera | Daniel Cruz| ? |
